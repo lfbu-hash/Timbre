@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom Color System mapped to the Brilliant "Vibrant Palette" (Cyber Punk / Electric Digital Luthier Studio) */
+  --color-background: #090d16;
+  --color-surface: #0f172a;
+  --color-surface-dim: #020617;
+  --color-surface-bright: #1e293b;
+  --color-surface-lowest: #020617;
+  --color-surface-low: #0f172a;
+  --color-surface-container: #1e293b;
+  --color-surface-container-high: #334155;
+  --color-surface-container-highest: #475569;
+  
+  --color-on-surface: #f8fafc;
+  --color-on-surface-variant: #94a3b8;
+  --color-outline: #475569;
+  --color-outline-variant: #334155;
+
+  /* Vibrant Accents */
+  --color-primary: #22d3ee; /* Electric Cyan */
+  --color-on-primary: #020617;
+  --color-primary-container: #0891b2;
+  --color-on-primary-container: #ecfeff;
+
+  --color-secondary: #d946ef; /* Neon Fuchsia */
+  --color-on-secondary: #4a044e;
+  --color-secondary-container: #c026d3;
+  --color-on-secondary-container: #fdf4ff;
+
+  --color-tertiary: #fbbf24; /* Sunset Gold / Amber */
+  --color-on-tertiary: #451a03;
+  --color-tertiary-container: #78350f;
+  --color-on-tertiary-container: #fef3c7;
+}
+
+/* Custom Tactical Patterns with Hardware Physics */
+.patina-noise {
+  background-image: url("https://www.transparenttextures.com/patterns/carbon-fibre.png");
+  opacity: 0.055;
+  pointer-events: none;
+}
+
+.wood-grain {
+  background: linear-gradient(rgba(15, 23, 42, 0.96), rgba(11, 17, 32, 0.97)), 
+              url('https://www.transparenttextures.com/patterns/dark-wood.png');
+}
+
+.natural-paper-overlay {
+  background-image: url('https://www.transparenttextures.com/patterns/natural-paper.png');
+}
+
+.brass-bevel {
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.08), 0 4px 20px -2px rgba(2, 6, 23, 0.6);
+  border: 1px solid #334155;
+}
+
+.tension-glow {
+  filter: drop-shadow(0 0 10px rgba(34, 211, 238, 0.45));
+}
+
+.slider-string {
+  width: 2px;
+  background: linear-gradient(to bottom, transparent, #22d3ee, #d946ef, transparent);
+}
+
+.input-carved {
+  box-shadow: inset 2px 2px 8px rgba(0,0,0,0.7), inset -1px -1px 2px rgba(255,255,255,0.02);
+}
+
+@keyframes subtle-vibration {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(0.8px); }
+  75% { transform: translateX(-0.8px); }
+}
+
+.vibrate-on-hover:hover {
+  animation: subtle-vibration 0.08s infinite;
+}
+
+.vibrate-active {
+  animation: subtle-vibration 0.04s infinite;
+}
+
+/* Custom animations and glowing utilities */
+@keyframes neon-pulse {
+  0%, 100% { opacity: 0.45; filter: blur(80px); }
+  50% { opacity: 0.75; filter: blur(120px); }
+}
+
+.glowing-backdrop {
+  animation: neon-pulse 6s infinite ease-in-out;
+}
+
+/* Custom styled scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #020617;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}

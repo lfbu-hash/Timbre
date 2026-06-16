@@ -1,0 +1,6 @@
+{
+  "name": "Timbre",
+  "description": "An premium AI-powered digital luthier sensory workbench. Translate emotional and environmental descriptors into physical instrument tuning profiles, acoustic color palettes, strings vibration synthesis, and tactile brass controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
